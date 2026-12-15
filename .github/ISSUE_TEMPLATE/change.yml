@@ -1,0 +1,78 @@
+name: Change or close a site
+description: Correct a site in the list, or say it is no longer used.
+title: "Change site: "
+labels: ["site-change"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill in only what should change. To take a note, club, website, permission height or the
+        launch pads off a site, put a single hyphen (-) in that box.
+  - type: input
+    id: site_key
+    attributes:
+      label: Site key
+      description: The site's short name, the file name under sites/ without .json.
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: What to do
+      options:
+        - Change the details
+        - Close this site
+    validations:
+      required: true
+  - type: input
+    id: site_name
+    attributes:
+      label: Site name
+  - type: input
+    id: latitude
+    attributes:
+      label: Latitude
+  - type: input
+    id: longitude
+    attributes:
+      label: Longitude
+  - type: input
+    id: country
+    attributes:
+      label: Country
+  - type: textarea
+    id: note
+    attributes:
+      label: Note
+  - type: input
+    id: club
+    attributes:
+      label: Club
+  - type: input
+    id: website
+    attributes:
+      label: Website
+  - type: input
+    id: ceiling_ft
+    attributes:
+      label: Permission height (feet)
+  - type: textarea
+    id: pads
+    attributes:
+      label: Launch pads
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: Why it should change.
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Agreement
+      options:
+        - label: This is a real launch site that I may share (not a private home or garden).
+          required: true
+        - label: I understand the position will be public on GitHub for good.
+          required: true
+        - label: I give this information to the public domain (CC0).
+          required: true

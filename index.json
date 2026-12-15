@@ -1,0 +1,143 @@
+{
+ "format": 1,
+ "built": "2026-12-15T21:01:20Z",
+ "sites": [
+  {
+   "key": "bishopscourt",
+   "name": "Ulster Rocketry, Bishopscourt",
+   "lat": 54.304,
+   "lon": -5.582,
+   "country": "GB",
+   "note": "Village or postcode near the field.",
+   "club": "Ulster Rocketry",
+   "added": "2026-12-15",
+   "checked": "2026-12-05",
+   "submitted_by": "GeneralScotch",
+   "version": 1,
+   "status": "active"
+  },
+  {
+   "key": "ears",
+   "name": "EARS, Elsworth, Cambridgeshire",
+   "lat": 52.2534,
+   "lon": -0.0861,
+   "country": "GB",
+   "note": "The club's own map point for the field.",
+   "club": "EARS",
+   "added": "2026-12-15",
+   "checked": "2026-12-05",
+   "submitted_by": "GeneralScotch",
+   "version": 1,
+   "status": "active"
+  },
+  {
+   "key": "fog",
+   "name": "Fins Over Gwent, Redwick",
+   "lat": 51.5547,
+   "lon": -2.833,
+   "country": "GB",
+   "note": "Village or postcode near the field.",
+   "club": "Fins Over Gwent",
+   "added": "2026-12-15",
+   "checked": "2026-12-05",
+   "submitted_by": "GeneralScotch",
+   "version": 1,
+   "status": "active"
+  },
+  {
+   "key": "gortin",
+   "name": "Ulster Rocketry, Gortin",
+   "lat": 54.718,
+   "lon": -7.233,
+   "country": "GB",
+   "note": "Village or postcode near the field.",
+   "club": "Ulster Rocketry",
+   "added": "2026-12-15",
+   "checked": "2026-12-05",
+   "submitted_by": "GeneralScotch",
+   "version": 1,
+   "status": "active"
+  },
+  {
+   "key": "larf",
+   "name": "LARF, Heckington, Lincolnshire",
+   "lat": 52.98,
+   "lon": -0.29,
+   "country": "GB",
+   "note": "Village or postcode near the field.",
+   "club": "LARF",
+   "added": "2026-12-15",
+   "checked": "2026-12-05",
+   "submitted_by": "GeneralScotch",
+   "version": 1,
+   "status": "active"
+  },
+  {
+   "key": "mach",
+   "name": "Machrihanish, Kintyre",
+   "lat": 55.436028,
+   "lon": -5.690639,
+   "country": "GB",
+   "note": "The pad, on the old airfield.",
+   "pads": [
+    [
+     55.436028,
+     -5.690639
+    ]
+   ],
+   "added": "2026-12-15",
+   "checked": "2026-12-05",
+   "submitted_by": "GeneralScotch",
+   "version": 1,
+   "status": "active"
+  },
+  {
+   "key": "mrc",
+   "name": "Midland Rocketry, Twycross",
+   "lat": 52.6639,
+   "lon": -1.5274,
+   "country": "GB",
+   "note": "The club's own map point for the field.",
+   "club": "Midland Rocketry",
+   "added": "2026-12-15",
+   "checked": "2026-12-05",
+   "submitted_by": "GeneralScotch",
+   "version": 1,
+   "status": "active"
+  },
+  {
+   "key": "nwr",
+   "name": "North West Rocketry, Out Rawcliffe",
+   "lat": 53.8711,
+   "lon": -2.8768,
+   "country": "GB",
+   "note": "Village or postcode near the field.",
+   "club": "North West Rocketry",
+   "added": "2026-12-15",
+   "checked": "2026-12-05",
+   "submitted_by": "GeneralScotch",
+   "version": 1,
+   "status": "active"
+  },
+  {
+   "key": "sara",
+   "name": "SARA, Fairlie Moor, Ayrshire",
+   "lat": 55.7269,
+   "lon": -4.8107,
+   "country": "GB",
+   "note": "The club's own map point, on the moor.",
+   "pads": [
+    [
+     55.726611,
+     -4.811583
+    ]
+   ],
+   "club": "SARA",
+   "added": "2026-12-15",
+   "checked": "2026-12-05",
+   "submitted_by": "GeneralScotch",
+   "version": 1,
+   "status": "active"
+  }
+ ]
+}

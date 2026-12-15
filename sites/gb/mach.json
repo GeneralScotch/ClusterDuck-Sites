@@ -1,0 +1,19 @@
+{
+ "key": "mach",
+ "name": "Machrihanish, Kintyre",
+ "lat": 55.436028,
+ "lon": -5.690639,
+ "country": "GB",
+ "note": "The pad, on the old airfield.",
+ "pads": [
+  [
+   55.436028,
+   -5.690639
+  ]
+ ],
+ "added": "2026-12-15",
+ "checked": "2026-12-05",
+ "submitted_by": "GeneralScotch",
+ "version": 1,
+ "status": "active"
+}

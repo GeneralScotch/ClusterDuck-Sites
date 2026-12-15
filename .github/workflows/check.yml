@@ -1,0 +1,20 @@
+name: Check a submission
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+
+# the check only reads the repository: it may comment on and label issues, nothing else
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # the issue's text is read by Python from the event file, never put into a command
+      - run: python3 tools/check_site.py event
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

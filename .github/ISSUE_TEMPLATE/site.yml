@@ -1,0 +1,74 @@
+name: Share a launch site
+description: Add a launch site to the list ClusterDuck users can search.
+title: "Add site: "
+labels: ["site-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Easier from ClusterDuck: open the Launch site window, pick your site and press **Share…**.
+
+        Everything here is public, and stays in the history of this repository for good.
+  - type: input
+    id: site_name
+    attributes:
+      label: Site name
+      description: Up to 80 characters, such as "SARA, Fairlie Moor, Ayrshire".
+    validations:
+      required: true
+  - type: input
+    id: latitude
+    attributes:
+      label: Latitude
+      description: Decimal degrees, north positive, such as 55.7266.
+    validations:
+      required: true
+  - type: input
+    id: longitude
+    attributes:
+      label: Longitude
+      description: Decimal degrees, east positive, such as -4.8116.
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country
+      description: Two-letter code, such as GB, IE or US.
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Note
+      description: Anything to know, up to 300 characters. No phone numbers or gate codes.
+  - type: input
+    id: club
+    attributes:
+      label: Club
+  - type: input
+    id: website
+    attributes:
+      label: Website
+      description: The club's or site's public web page, starting https://
+  - type: input
+    id: ceiling_ft
+    attributes:
+      label: Permission height (feet)
+      description: The height flights may reach there, if it has one.
+  - type: textarea
+    id: pads
+    attributes:
+      label: Launch pads
+      description: Exact pad positions, one a line as latitude, longitude. Within 5 km of the site.
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Agreement
+      options:
+        - label: This is a real launch site that I may share (not a private home or garden).
+          required: true
+        - label: I understand the position will be public on GitHub for good.
+          required: true
+        - label: I give this information to the public domain (CC0).
+          required: true

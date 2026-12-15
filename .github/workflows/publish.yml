@@ -1,0 +1,19 @@
+name: Publish an approved site
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  publish:
+    if: github.event.label.name == 'approved'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/publish_site.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

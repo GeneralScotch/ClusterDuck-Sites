@@ -1,0 +1,20 @@
+{
+ "key": "sara",
+ "name": "SARA, Fairlie Moor, Ayrshire",
+ "lat": 55.7269,
+ "lon": -4.8107,
+ "country": "GB",
+ "note": "The club's own map point, on the moor.",
+ "pads": [
+  [
+   55.726611,
+   -4.811583
+  ]
+ ],
+ "club": "SARA",
+ "added": "2026-12-15",
+ "checked": "2026-12-05",
+ "submitted_by": "GeneralScotch",
+ "version": 1,
+ "status": "active"
+}
