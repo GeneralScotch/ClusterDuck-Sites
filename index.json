@@ -1,6 +1,6 @@
 {
  "format": 1,
- "built": "2026-12-17T08:22:36Z",
+ "built": "2026-12-17T08:47:32Z",
  "sites": [
   {
    "key": "bishopscourt",
@@ -135,6 +135,19 @@
    "club": "SARA",
    "added": "2026-12-15",
    "checked": "2026-12-05",
+   "submitted_by": "GeneralScotch",
+   "version": 1,
+   "status": "active"
+  },
+  {
+   "key": "test-mount-everest-summit",
+   "name": "TEST: Mount Everest summit",
+   "lat": 27.988056,
+   "lon": 86.925278,
+   "country": "NP",
+   "note": "A test of the site list, not a launch site. Do not fly from here.",
+   "added": "2026-12-15",
+   "checked": "2026-12-15",
    "submitted_by": "GeneralScotch",
    "version": 1,
    "status": "active"
