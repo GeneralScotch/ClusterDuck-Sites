@@ -1,0 +1,13 @@
+{
+ "key": "test-trafford-centre",
+ "name": "TEST: The Trafford Centre, Manchester",
+ "lat": 53.465276,
+ "lon": -2.347973,
+ "country": "GB",
+ "note": "A test of the site list, not a launch site. It is a shopping centre. Do not fly from here.",
+ "added": "2026-12-17",
+ "checked": "2026-12-17",
+ "submitted_by": "GeneralScotch",
+ "version": 1,
+ "status": "active"
+}
